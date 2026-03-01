@@ -6,6 +6,12 @@ use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use App\Models\Boss;
 
+/**
+ * BossSeeder
+ * 
+ * Rellena la tabla de jefes con 10 iconos de Dark Souls para propósitos de demostración.
+ * Ejecutar: php artisan db:seed --class=BossSeeder
+ */
 class BossSeeder extends Seeder
 {
     /**
