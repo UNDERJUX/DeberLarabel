@@ -185,12 +185,6 @@ git log --oneline
 
 ## 👨‍💻 Autor
 
-Proyecto desarrollado como actividad educativa para introducir Laravel y arquitectura MVC.
+Proyecto desarrollado por Julian Guanin como actividad educativa para introducir Laravel y arquitectura MVC.
 
 **Fecha de Creación**: Febrero 2026
-
----
-
-## 📄 Licencia
-
-Este proyecto está bajo licencia MIT.
