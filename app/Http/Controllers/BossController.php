@@ -5,6 +5,12 @@ namespace App\Http\Controllers;
 use App\Models\Boss;
 use Illuminate\Http\Request;
 
+/**
+ * BossController
+ * 
+ * Controlador para manejar todas las operaciones CRUD relacionadas con los jefes.
+ * Implementa los 7 métodos del patrón RESTful: index, create, store, show, edit, update, destroy.
+ */
 class BossController extends Controller
 {
     /**
